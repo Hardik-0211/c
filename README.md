@@ -2,9 +2,6 @@
 
 ![Network topology screenshot](screenshots/network-topology.png)
 
-> Replace the image above with a screenshot or GIF of your Cisco Packet
-> Tracer topology. Create a `screenshots` folder in the repository and
-> add the image there.
 
 A collection of Cisco IOS configuration notes for practicing OSPF
 authentication, NTP, Syslog, SSH, Zone-Based Firewall (ZBF), and
